@@ -1,1 +1,7 @@
 "Monday: Software Engineering" 
+"Tuesday:Introdaction to programming"
+"wednesday :History "
+"Thursday :Global "
+"Friday: Discrete maths"
+"Saturday: Probability and Stastics"
+"Sunday: Free"
